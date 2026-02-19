@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>หน้าแรก</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loader"><div class="loader-text">กำลังโหลดข่าว...</div></div>
+
+<header>ภาพยนตร์ อนงค์</header>
+
+<nav>
+<a href="index.html">หน้าแรก</a>
+<a href="content.html">เนื้อหา</a>
+<a href="login.html">เข้าสู่ระบบ</a>
+<a href="about.html">เกี่ยวกับ</a>
+</nav>
+
+<center><img src="img/1.jpg" width="500" height="600"></center>
+<div class="container">
+<div class="card">
+<h2>วิกิพีเดีย"อนงค์"</h2>
+<button class="yt-button" onclick="openYTt()">
+  ▶ เปิดวิกิพีเดีย
+</button>
+
+<script>
+function openYTt() {
+  window.open("https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%99%E0%B8%87%E0%B8%84%E0%B9%8C_(%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%A2%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B9%8C%E0%B9%84%E0%B8%97%E0%B8%A2)", "_blank");
+}
+</script>
+
+</div>
+
+<div class="card">
+<h2>ตัวอย่างภาพยนต์</h2>
+<button class="yt-button" onclick="openYT()">
+  ▶ ดูตัวอย่างบน YouTube
+</button>
+
+<script>
+function openYT() {
+  window.open("https://www.youtube.com/watch?v=Tf6HhncxK6s", "_blank");
+}
+</script>
+</div>
+
+<footer>© 2026 จัดทำเพื่อการศึกษา</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
